@@ -646,6 +646,8 @@
     <string name="charging_sounds_enable_title">Enable charging sounds</string>
     <string name="charging_sounds_summary">Play a sound when connecting or disconnecting a power source</string>
     <string name="power_notifications_vibrate_title">Vibrate</string>
+    <string name="charging_disconnect_feedback_title">Notify on disconnect</string>
+    <string name="charging_disconnect_feedback_summary">Also play the sound and vibrate when a power source is disconnected</string>
     <string name="charging_sounds_ringtone_silent">Silent</string>
     <string name="charging_sounds_notification_category_title">Notification sounds</string>
     <string name="wired_charging_sounds_title">Wired charging</string>

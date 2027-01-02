@@ -25,6 +25,13 @@
         android:dependency="charging_sounds_enabled"
         android:defaultValue="true" />
 
+    <lineageos.preference.SecureSettingSwitchPreference
+        android:key="charging_disconnect_feedback_enabled"
+        android:title="@string/charging_disconnect_feedback_title"
+        android:summary="@string/charging_disconnect_feedback_summary"
+        android:dependency="charging_sounds_enabled"
+        android:defaultValue="true" />
+
     <PreferenceCategory
         android:key="charging_sounds_category"
         android:title="@string/charging_sounds_notification_category_title" >
